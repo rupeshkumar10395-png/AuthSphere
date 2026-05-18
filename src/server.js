@@ -3,7 +3,6 @@ const dotenv = require("dotenv");
 const app = require("./app");
 
 dotenv.config();
-console.log(process.env.MONGO_URI);
 mongoose
   .connect(process.env.MONGO_URI)
   .then(() => {
